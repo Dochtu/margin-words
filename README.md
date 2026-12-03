@@ -6,6 +6,16 @@
 
 单词与复习记录保存在设备本地；对话提取依赖可访问的 Python 智能体服务。工程当前仅包含 Android 平台目录，原生入口为 Flutter 宿主。
 
+## 界面预览
+
+Android 模拟器原生运行截图，使用合成词条。运行环境见[截图说明](docs/screenshots/README.md)。
+
+<p>
+  <img src="docs/screenshots/01-today.png" width="230" alt="今日回顾（演示数据）" />
+  <img src="docs/screenshots/02-flashcard-answer.png" width="230" alt="翻卡答案（演示数据）" />
+  <img src="docs/screenshots/03-word-library.png" width="230" alt="本地词库（演示数据）" />
+</p>
+
 ## 使用流程
 
 ```mermaid

@@ -1,0 +1,33 @@
+{
+  "captured_at": "2026-12-03T16:47:47+08:00",
+  "data_kind": "synthetic-demo",
+  "platform": "Android API 35 x86_64 emulator, Flutter debug APK",
+  "viewport": "1080 × 2400",
+  "source_base_commit": "e6f52b98a8b2697114b38ee5330aa97ff93c38d1",
+  "screenshots": [
+    {
+      "file": "01-today.png",
+      "label": "今日回顾",
+      "width": 1080,
+      "height": 2400,
+      "bytes": 104117,
+      "sha256": "e23f62c9c19f45cbe2b876b5d82d1f553ef3f0f943f38c4b37cfa6a38acbe944"
+    },
+    {
+      "file": "02-flashcard-answer.png",
+      "label": "翻卡答案",
+      "width": 1080,
+      "height": 2400,
+      "bytes": 94599,
+      "sha256": "a210f9691e3bbc31ee22053016695a179fe0a1aaf9add26fd1ae25a95ff87a54"
+    },
+    {
+      "file": "03-word-library.png",
+      "label": "本地词库",
+      "width": 1080,
+      "height": 2400,
+      "bytes": 180296,
+      "sha256": "6f5a93f115895d6e557ec4e97ada34af21b2526102dcda62eb64a4ece28244b0"
+    }
+  ]
+}

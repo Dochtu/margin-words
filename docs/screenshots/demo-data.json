@@ -1,0 +1,45 @@
+{
+  "data_kind": "synthetic-demo",
+  "words": [
+    {
+      "word": "architecture",
+      "phonetic": "/ˈɑːrkɪtektʃər/",
+      "meaning": "架构；体系结构"
+    },
+    {
+      "word": "lifecycle",
+      "phonetic": "/ˈlaɪfsaɪkəl/",
+      "meaning": "生命周期"
+    },
+    {
+      "word": "coroutine",
+      "phonetic": "/ˌkoʊruːˈtiːn/",
+      "meaning": "协程"
+    },
+    {
+      "word": "resilience",
+      "phonetic": "/rɪˈzɪliəns/",
+      "meaning": "恢复力；韧性"
+    },
+    {
+      "word": "transaction",
+      "phonetic": "/trænˈzækʃən/",
+      "meaning": "事务；交易"
+    },
+    {
+      "word": "compose",
+      "phonetic": "/kəmˈpoʊz/",
+      "meaning": "组成；创作"
+    },
+    {
+      "word": "inspection",
+      "phonetic": "/ɪnˈspekʃən/",
+      "meaning": "检查；巡检"
+    },
+    {
+      "word": "collaborate",
+      "phonetic": "/kəˈlæbəreɪt/",
+      "meaning": "合作；协作"
+    }
+  ]
+}
