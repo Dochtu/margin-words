@@ -177,7 +177,7 @@ App 在确认页顶部用一行灰字展示，避免"筛没筛过看不出来"�
 
 - **服务端不存会话**。`messages` + 上一轮 `candidates` 由手机端带回，所以"单次上下文记忆"= App 里的聊天记录；
 - `candidates` 只在"用户追问、没发新照片"时使用——在这批词上重新筛，不必重读图片；
-- `actions` 里的 `import_words` **不由服务端执行**，手机端拿到后写 SQLite（数据不出手机）；
+- `actions` 里的 `import_words` **不由服务端执行**，手机端拿到后写入本地 SQLite；
 - 用户说"先看看/先别导入"时，即使模型调了工具也不会返回动作。
 
 ### `POST /extract`（旧接口，保留兼容）
@@ -231,8 +231,8 @@ App 在确认页顶部用一行灰字展示，避免"筛没筛过看不出来"�
 
 ## 隐私边界
 
-- 默认**只上传 OCR 文字**，不上传图片（`allow_vision=false` 时请求体里没有 `image_base64`）。
-- 只有用户在 App 里打开「允许上传照片识别圈选」，才会把这一张照片交给视觉模型。
+- 当前 Flutter 聊天入口由 `AppConfig.agentAllowVision` 控制图片发送，默认开启；开启时图片会编码后发送至配置的智能体服务。
+- 关闭图片发送需在 `lib/core/app_config.dart` 将 `_codeAllowVision` 改为 `false` 并重新构建，此时当前聊天入口仅发送 OCR 文本和文字上下文。旧版 `/extract` 的 `allow_vision` 参数策略与当前 `/chat` 入口应分别理解。
 - API Key 只在服务端（`.env` 或环境变量），App 里只有一个服务地址。
 - 服务本身不落盘、不记录请求内容。
 
